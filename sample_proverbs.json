@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "proverb": "अति सर्वत्र वर्जयेत्",
+    "input_language": "Hindi",
+    "target_language": "Hindi",
+    "translation": "अति सर्वत्र वर्जयेत्",
+    "english_translation": "Avoid excess in everything",
+    "cultural_significance": "This Sanskrit proverb is deeply rooted in Indian philosophy and is often quoted in religious texts, educational institutions, and family teachings. It represents the core principle of moderation in Hindu, Buddhist, and Jain traditions.",
+    "location": {
+      "state": "Uttar Pradesh",
+      "district": "Varanasi",
+      "village": "Sarnath"
+    },
+    "context": "This Sanskrit proverb teaches moderation in all aspects of life. It's commonly used to advise against going to extremes.",
+    "source": "Ancient Sanskrit literature",
+    "timestamp": "2024-01-15T10:30:00",
+    "ai_validated": true
+  },
+  {
+    "id": 2,
+    "proverb": "கற்றது கை மண் அளவு, கல்லாதது உலகளவு",
+    "input_language": "Tamil",
+    "target_language": "Tamil",
+    "translation": "கற்றது கை மண் அளவு, கல்லாதது உலகளவு",
+    "english_translation": "What you have learned is a handful of sand, what you haven't learned is the size of the world",
+    "cultural_significance": "This proverb reflects the Tamil culture's deep respect for education and continuous learning. It's often used in Tamil Nadu schools and colleges to motivate students. The metaphor of sand and world shows the humility embedded in Tamil culture.",
+    "location": {
+      "state": "Tamil Nadu",
+      "district": "Madurai",
+      "village": "Madurai"
+    },
+    "context": "A Tamil proverb emphasizing the vastness of knowledge and the importance of continuous learning.",
+    "source": "Traditional Tamil wisdom",
+    "timestamp": "2024-01-15T11:45:00",
+    "ai_validated": true
+  },
+  {
+    "id": 3,
+    "proverb": "धैर्यं सर्वत्र विजयते",
+    "input_language": "Hindi",
+    "target_language": "Hindi",
+    "translation": "धैर्यं सर्वत्र विजयते",
+    "english_translation": "Patience conquers everywhere",
+    "cultural_significance": "This proverb is central to Indian spiritual and philosophical traditions. It's often quoted during difficult times and is part of the moral education in Indian families. It reflects the Indian value system of perseverance and inner strength.",
+    "location": {
+      "state": "Rajasthan",
+      "district": "Jaipur",
+      "village": "Amber"
+    },
+    "context": "This proverb highlights the power of patience and perseverance in overcoming challenges.",
+    "source": "Classical Sanskrit text",
+    "timestamp": "2024-01-15T12:15:00",
+    "ai_validated": false
+  }
+]

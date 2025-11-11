@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "proverb": "mawa masth untav",
+    "language": "Telugu",
+    "translation": "",
+    "context": "",
+    "source": "",
+    "timestamp": "2025-09-09T22:47:23.332722",
+    "ai_validated": false
+  },
+  {
+    "id": 1,
+    "proverb": "friend in need is friend indeed",
+    "input_language": "English",
+    "target_language": "Hindi",
+    "translation": "",
+    "english_translation": "",
+    "cultural_significance": "",
+    "location": {
+      "state": "Telangana",
+      "district": "",
+      "village": "hyderabad"
+    },
+    "context": "",
+    "source": "",
+    "timestamp": "2025-11-12T01:41:15.473556",
+    "ai_validated": false
+  }
+]
