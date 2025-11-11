@@ -1,5 +1,7 @@
 # 📚 Indian Proverbs Collector - Project Summary
 
+## View Demo -> [click here]<https://youtu.be/t12OIboCrt8?si=WRf1Bd-Y-bNsgMZb>
+
 ## 🎯 Project Overview
 
 Successfully created a comprehensive **AI-powered Indian Proverbs Collection App** using Streamlit and Sarvam AI models from Hugging Face. The application supports multiple Indian languages and provides intelligent guidance for proverb collection.
@@ -206,3 +208,4 @@ The project serves as a comprehensive example of building AI-powered application
 **Project Status: ✅ COMPLETED**  
 **Ready for Deployment: ✅ YES**  
 **Hugging Face Spaces Compatible: ✅ YES**
+
